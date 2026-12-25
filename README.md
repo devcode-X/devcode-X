@@ -9,7 +9,7 @@ I build tools for studying, evaluating AI systems and understanding how automate
 | Project | What to try | Built with |
 | --- | --- | --- |
 | [Study Assistant](https://github.com/devcode-X/AI-STUDY-ASSISTANT) | Upload course notes, generate practice questions and plan revision around an exam date. | FastAPI, React, SQLAlchemy |
-| [Vasuli](https://github.com/devcode-X/financial-payment-recovery) | Trace a declined payment through the recovery dashboard and replay recorded test scenarios. | TypeScript, React, Vite |
+| [Vasuli](https://github.com/devcode-X/financial-payment-recovery) | [Open the simulation](https://devcode-x.github.io/financial-payment-recovery/) to trace a declined payment through the recovery dashboard and replay recorded test scenarios. | TypeScript, React, Vite |
 | [Deepfake AI](https://github.com/devcode-X/deepfake-ai) | Compare image classifiers with a vision model’s judgment and inspect the evidence behind a result. | OpenCV, FastAPI, Streamlit |
 | [Disaster message classification](https://github.com/devcode-X/AIDISASTERMANAGEMENT/tree/main) | Explore topic labels in the Figure Eight message dataset. An educational project based on the Udacity disaster response exercise. | scikit-learn, Flask, SQLite |
 
