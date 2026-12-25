@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 262" role="img" aria-labelledby="name">
+<title id="name">Devansh Awasthi · AI and software projects</title>
+<defs>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#43656a"/></pattern>
+<linearGradient id="wave"><stop stop-color="#84a9ff"/><stop offset="1" stop-color="#53ffbc"/></linearGradient>
+<clipPath id="frame"><rect width="960" height="262" rx="18"/></clipPath>
+<style>
+text{font-family:Consolas,monospace}
+.signal{animation:travel 9s linear infinite;stroke-dasharray:360 40}
+.cursor{animation:blink 1.5s steps(2,end) 4}
+@keyframes blink{50%{opacity:0}}
+@keyframes travel{to{stroke-dashoffset:-400}}
+@media(prefers-reduced-motion:reduce){.cursor,.signal{animation:none}}
+</style></defs>
+<g clip-path="url(#frame)"><rect width="960" height="262" fill="#0c1722"/>
+<rect x="552" y="50" width="410" height="215" fill="url(#grid)"/>
+<g fill="#ff836e"><circle cx="31" cy="25" r="6"/><circle cx="51" cy="25" r="6" fill="#ffd077"/><circle cx="71" cy="25" r="6" fill="#55d99a"/></g>
+<text x="480" y="31" text-anchor="middle" fill="#b6cbd9" font-size="16">devcode-X / workspace</text>
+<path d="M0 50H960" stroke="#304456"/>
+<text x="40" y="97" fill="#65efd0" font-size="20">$ whoami</text>
+<text x="37" y="163" fill="#f4f9ff" style="font:700 58px Arial,sans-serif;letter-spacing:-2px">Devansh Awasthi</text>
+<text x="40" y="214" font-size="20" fill="#bed4ec">machine learning · APIs · web apps</text>
+<rect class="cursor" x="455" y="196" width="11" height="21" fill="#65efd0"/>
+<g class="signal" fill="none" stroke="url(#wave)" stroke-width="1.8"><path d="M610 105 Q660 110 704 86 T820 100 T970 54" opacity="0.35"/>
+<path d="M610 111 Q660 119 704 91 T820 105 T970 64" opacity="0.385"/>
+<path d="M610 117 Q660 128 704 96 T820 110 T970 74" opacity="0.42"/>
+<path d="M610 123 Q660 137 704 101 T820 115 T970 84" opacity="0.45499999999999996"/>
+<path d="M610 129 Q660 146 704 106 T820 120 T970 94" opacity="0.49"/>
+<path d="M610 135 Q660 155 704 111 T820 125 T970 104" opacity="0.525"/>
+<path d="M610 141 Q660 164 704 116 T820 130 T970 114" opacity="0.56"/>
+<path d="M610 147 Q660 173 704 121 T820 135 T970 124" opacity="0.595"/>
+<path d="M610 153 Q660 182 704 126 T820 140 T970 134" opacity="0.63"/>
+<path d="M610 159 Q660 191 704 131 T820 145 T970 144" opacity="0.665"/>
+<path d="M610 165 Q660 200 704 136 T820 150 T970 154" opacity="0.7"/>
+<path d="M610 171 Q660 209 704 141 T820 155 T970 164" opacity="0.735"/>
+<path d="M610 177 Q660 218 704 146 T820 160 T970 174" opacity="0.77"/>
+<path d="M610 183 Q660 227 704 151 T820 165 T970 184" opacity="0.805"/>
+<path d="M610 189 Q660 236 704 156 T820 170 T970 194" opacity="0.8400000000000001"/>
+<path d="M610 195 Q660 245 704 161 T820 175 T970 204" opacity="0.875"/>
+<path d="M610 201 Q660 254 704 166 T820 180 T970 214" opacity="0.91"/></g></g></svg>
